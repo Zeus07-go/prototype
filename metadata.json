@@ -1,0 +1,6 @@
+{
+  "name": "OYE",
+  "description": "A quieter, receiver-first messaging concept with Catch-Up blur ribbons, Focus Shield modes, 3-gear composer, and 6 day/night atmospheres.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
